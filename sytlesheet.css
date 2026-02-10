@@ -1,0 +1,283 @@
+*{
+    margin:0px;
+    font-family:arial;
+    padding:0px;
+    border:border-box;
+}
+.navbar{
+    height:60px;
+    width:100%;
+    background-color:#0f1111;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+
+}
+.navlogo{
+    height:50px;
+    width:100px;
+
+}
+.logo{
+    height:50px;
+    width:100px;
+    background-image: url(amazon_logo.png);
+    background-size:cover;
+}
+
+.border{
+    border:1.5px solid transparent;
+}
+.border:hover{
+    border:1.5px solid  white;
+}
+/**address styling**/
+.content1{
+    color:#cccccc;
+    font-size:0.85rem;
+    margin-left:17px;
+     
+}
+.content2{
+    font-size:1rem;
+    margin-left:3px;
+    font-weight:700;
+ 
+}
+.address-icon{
+    display:flex;
+    align-items:center;
+}
+/**nav search input styling**/
+.nav-search{
+   display:flex;
+   background-color:green;
+   width:600px;
+   height:40px;
+   border-radius:4px;
+   display:flex;
+   justify-content:space-evenly;
+}
+
+.search-select{
+   border-top-left-radius:4px;
+   border-bottom-left-radius:4px;
+   background-color:#f3f3f3;
+   width:45px;
+   text-align:center;
+   border:none;
+}
+
+.search-input{
+    width:520px;
+    font-size:1rem;
+    border:none;
+}
+.search-icon{
+    width:40px;
+    background-color:#f3bd68;
+    text-align:center;
+    border-top-right-radius:4px;
+    border-bottom-right-radius:4px;
+}
+.search-icon i{
+    margin-top:10px;
+    font-size:1.2rem;
+    border:none;
+    color:#0f0f0f;
+}
+.nav-search:hover{
+    border:2px solid orange;
+}
+span{
+    font-size:0.6rem;
+    font-weight:700;
+    color:#cccccc;
+}
+.nav-second{
+    font-size:0.7rem;
+    font-weight:700;
+}
+/**nav cart styleing**/
+.nav-cart i{
+    font-size:30px;
+}
+.nav-cart{
+   display:flex;
+}
+
+.cart{
+    margin-top:14px;
+    font-size:0.85rem;
+    font-weight:600;
+}
+/**styling otehr than navbar**/
+.pannel{
+    background-color:#222f3d;
+    display:flex;
+    justify-content:space-evenly;
+    height:40px;
+    width:100%;
+    color:white;
+    align-items:center;
+}
+.pannel-options{
+    display:inline;
+    width:70%;
+    display:flex;
+    font-size:0.85rem;
+}
+.pannel-deals{
+    font-size:0.9rem;
+    font-weight:650;
+
+}
+.pannel-options p{
+    margin-left:13px;
+}
+
+.herosection{
+    background-image:url(hero_image.jpg);
+    background-size:cover;
+    height:380px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+}
+
+.heromessage{
+    height:40px;
+    width:80%;
+    background-color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.75rem;
+    margin-bottom:25px;
+    
+}
+.heromessage a{
+    color:#007785;
+}
+
+/**box styling**/
+.boxsection{
+    display:flex;
+    justify-content:space-evenly;
+    background-color:#e2e7e6;
+}
+.box{
+    height:380px;
+    width:23%;
+    background-color:white;
+
+}
+.box-image1{
+    height:300px;
+    background-image:url(box2_image.jpg);
+    background-size:cover;
+}
+.box-imagecontent{
+    margin-left:10px;
+    margin-right:10px;
+}
+.box-imagecontent p{
+    color:#007785;
+    margin-top:10px;
+}
+/**box2**/
+.box-image2{
+    height:300px;
+    background-image:url(box5_image.jpg);
+    background-size:cover;
+}
+/**box3**/
+.box-image3{
+    height:300px;
+    background-image:url(box4_image.jpg);
+    background-size:cover;
+}
+/**box4**/
+.box-image4{
+    height:300px;
+    background-image:url(box7_image.jpg);
+    background-size:cover;
+}
+
+/** footer1**/
+.footer1{
+  height:50px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background-color:#37475a;
+  color:white;
+  margin-top:15px;
+}
+.footer1-content{
+    font-size:0.9rem;
+}
+
+.footer2{
+    height:400px;
+    width:100%;
+    background-color:#232f3E;
+    display:flex;
+    justify-content:space-evenly;
+    align-items :center;
+
+}
+
+.content-footer2-1{
+    height:290px;
+    width:200px;
+    
+}
+.content-footer2-1 h4{
+    color:#FFFFFF;
+    font:16px;
+    font-family:Arial;
+}
+.content-footer2-1 p{
+    color:#DDDDDD;
+    font:14px;
+    font-family:arial;
+    
+
+}
+.box-section2{
+    height:380px;
+    width:100%;
+    display:flex;
+    margin-top:30px;
+    margin-bottom:20px;
+    background-color:#e2e7e6;
+    display:flex;
+    justify-content:center;
+    justify-content:space-evenly;
+
+}
+.box-image5{
+    height:300px;
+    background-image:url(box1_image.jpg);
+    background-size:cover;
+}
+.box-image6{
+    height:300px;
+    background-image:url(box3_image.jpg);
+    background-size:cover;
+}
+
+.box-image7{
+    height:300px;
+    background-image:url(box8_image.jpg);
+    background-size:cover;
+}
+
+.box-image8{
+    height:300px;
+    background-image:url(box6_image.jpg);
+    background-size:cover;
+}
